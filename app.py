@@ -11,9 +11,13 @@ import pandas as pd
 from flask_bootstrap import Bootstrap
 import os
 from werkzeug.utils import secure_filename
+from pathlib import Path
 
 app = Flask(__name__)
 bootstrap = Bootstrap(app)
+
+# Get the directory where the script is located
+BASE_DIR = Path(__file__).resolve().parent
 
 ASSETS_DIR = BASE_DIR / 'assets'
 RASTER_FILE = ASSETS_DIR / 'EUNIS2.tif'

@@ -15,9 +15,10 @@ from werkzeug.utils import secure_filename
 app = Flask(__name__)
 bootstrap = Bootstrap(app)
 
-RASTER_FILE = r'C:\Users\ksideris\Documents\Natural Capital tool\Web app test\EUNIS2.tif'
-CSV_FILE = r'C:\Users\ksideris\Documents\Natural Capital tool\GIS\colormap.csv'
-ES_SCORES_FILE = r'C:\Users\ksideris\Documents\Natural Capital tool\GIS\ES_Scores.csv'
+ASSETS_DIR = BASE_DIR / 'assets'
+RASTER_FILE = ASSETS_DIR / 'EUNIS2.tif'
+CSV_FILE = ASSETS_DIR / 'colormap.csv'
+ES_SCORES_FILE = ASSETS_DIR / 'ES_Scores.csv'
 
 uploaded_shapefile = None
 

@@ -1,2 +1,2 @@
-# SAC Ecosystems Services Tool
+# Ecosystems Services Tool
 Web-app for SAC Ecosystems Services tool.
